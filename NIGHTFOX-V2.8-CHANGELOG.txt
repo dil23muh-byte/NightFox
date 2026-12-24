@@ -1,0 +1,32 @@
+NIGHTFOX STUDIO v2.8 — EXPERIENCE & VISUAL SYSTEM
+
+Homepage
+- Refined the hero around the Blender 3D fox with a stronger violet/pink halo and soft entrance animation.
+- Main actions now lead to Apps and the new Development Lab.
+- Kept existing mascot drag interaction and fox animation system.
+
+Visual language
+- Refined glass surfaces, purple edge lighting and card hover states.
+- Added a subtle pointer-following ambient spotlight on desktop.
+- Preserved seasonal background particles and the winter snow / card-snow interactions.
+- Added a short branded loader that dismisses on load and has a safe timeout fallback.
+- Preserved the active navigation marker, footer structure, page transition and scroll-progress behavior.
+
+Applications
+- Added accessible filters to the application catalogue.
+- Added system-requirement and version-information panels to DiskKey and USB Tester pages.
+- Added screenshot gallery layout slots. Real product screenshots are not included; placeholders clearly say that real screenshots are pending.
+- No version dates or system requirements are invented for unreleased products.
+
+Development
+- Added the Development Laboratory page with status filters and five project/workstream cards.
+- Added the page to navigation, footer and site search.
+
+Performance / controls
+- Added optional low-power mode; enabled by default on narrow mobile screens unless the visitor has saved a preference.
+- Low-power mode reduces 3D pixel ratio, limits seasonal canvas frame rate and disables pointer trail.
+- Existing light/dark theme and motion-effects controls remain.
+
+Language
+- Added English translations for all new page content, filters, controls and gallery labels.
+- Retained the existing dynamic translation observer.

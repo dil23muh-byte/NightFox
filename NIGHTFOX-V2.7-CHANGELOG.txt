@@ -1,0 +1,19 @@
+NIGHTFOX STUDIO v2.7 — LANGUAGE FIX + VISUAL FINISH
+
+Language system
+- Completed missing English translations for page titles, breadcrumbs, headings and product details.
+- Reworked the translation runtime to retain Turkish source text and switch reliably in both directions.
+- Added a MutationObserver so dynamically created UI (search modal, announcements and injected elements) follows the selected language.
+- Added language-change events for live components.
+- Fixed dynamic labels: FAQ result count, menu, theme, search, support notifications and 3D fox loading status.
+- Localized the contact email draft labels when English is selected.
+- Preserved product names, technical terms, URLs and email addresses.
+
+Visual refinement
+- Refined product showcase cards with a consistent purple/lilac/pink visual finish.
+- Added subtle page-entry and local-page transition animations.
+- Page transitions respect the motion-effects setting and reduced-motion preference.
+
+Maintenance
+- Updated local asset cache versions to v2.7.
+- Preserved the existing pages, 3D GLB model, snow/card-snow effects and site content.
